@@ -174,7 +174,7 @@ int main() {
     tree.insert(3);
     tree.insert(7);
     tree.insert(8);
-    tree.insert(9);
+    tree.insert(24);
     tree.display();
     cout << endl;
     tree.search(3);
