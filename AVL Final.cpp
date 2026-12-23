@@ -129,10 +129,9 @@ int main() {
     tree.insert(20);
     tree.insert(30);
     tree.insert(40);
-    tree.insert(50);
+    tree.insert(30);
     tree.insert(25);
     tree.search(25);
-    tree.search(50);
     tree.search(100);
 
     return 0;
